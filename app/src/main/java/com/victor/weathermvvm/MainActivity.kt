@@ -1,4 +1,4 @@
-package com.victor.weathermvvm
+package com.victor.climacompose
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
